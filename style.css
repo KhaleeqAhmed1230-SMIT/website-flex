@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; solid 2px
+}
+body{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+.container{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px;
+    gap: 30px;
+    font-weight: 17px;
+    font-family: serif;
+    color: rgb(223, 150, 150);
+
+}
+.container>div{
+    flex: 100%;
+    background-color: rgb(99, 113, 135);
+    
+
+}
+.subcontainer{
+    display: flex; 
+    flex flex-wrap: wrap;
+    gap:10px;
+    border 2 px; solid black 
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min max-height: 50px;
+    background:6666;
+    border-radius: 3px;
+}
+.sidebar{
+    flex:1
+    background: rgb(75,186,75);
+    width: 200px;
+
+
+}
+.maincontent{
+    flex: 4;
+    display: flex;
+    flex-direction: wrap;
+    gap: 20px;
+    border-radius: 5px;
+
+
+
+}
+.main_container>div{
+    flex: 100%;
+    gap: 10px
+  width: 1000px
+
+}
+h4{
+    padding: 10px;
+}
+.main{
+    min-height: 250px;
+    min-width: 600px;
+    background: rgb(74, 74, 125);
+    gap: 10px;
+    background-origin: 2px;
+border: solid 2px;
+
+}
+.content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+    border: solid red 5px;
+
+
+}
+.content1, .content2, .content3{
+    min-height: 200px;
+     background: rgb(179, 179, 183);
+flex: 1;
+
+}
+.footer{
+    flex: 1200px;
+    min-height: 50px;
+    background-color: brown;
+}
+.sidebar ,.main ,.content>div{
+    display: flex;
+    justify-content: center;
+    background: rgb(38, 18, 56);
+    border-radius: 3px;
+    border: silver;
+
+}
+@media only screen and (max-width :768px)
+.subcontainer{
+    flex-direction: column;
+}
+.sidebar{
+    min-height: 50px;
+    min-width: 50px;
+
+
+}
+@media only screen and (max-width :660px){
+    .content>div{
+        flex: 100px;
+    }
+.content1, .content2, .content3{
+    min-height: 200px; important
+}
+}
